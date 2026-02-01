@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hi there 👋 I'm Albash Ahmed
 
-<!--
-**Albash-ahmed/Albash-ahmed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Offensive Security Analyst (Student)** with a strong interest in  
+Network Security, Penetration Testing, and Threat Analysis.
 
-Here are some ideas to get you started:
+I’m currently learning:
+- Penetration Testing methodologies  
+- Network Security & Threat Analysis  
+- Blue Team & Incident Response fundamentals  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m currently working on:
+- Hands-on cybersecurity labs & projects  
+- Vulnerability assessment and security testing practice  
+
+I’m looking to collaborate on:
+- Cybersecurity projects  
+- Open-source security tools  
+- CTFs and learning-based initiatives  
+
+Ask me about:
+- Cybersecurity fundamentals  
+- Ethical hacking & security tools  
+- Video editing & content creation  
+
+Fun fact:
+- I’m also a **professional video editor** with 2.5+ years of experience, having worked with 50+ clients worldwide.
+
+How to reach me:
+- 📧 **albashsec@gmail.com**
+
