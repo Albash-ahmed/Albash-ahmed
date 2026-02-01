@@ -1,4 +1,4 @@
-## Hi there 👋 I'm Albash Ahmed
+## Hi 👋 I'm Albash Ahmed
 
 **Offensive Security Analyst (Student)** with a strong interest in  
 Network Security, Penetration Testing, and Threat Analysis.
