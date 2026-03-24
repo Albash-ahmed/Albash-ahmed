@@ -1,30 +1,35 @@
 ## Hi there 👋 I'm Albash Ahmed
 
-🔐 **Offensive Security Analyst (Student)** with a strong interest in  
-Network Security, Penetration Testing, and Threat Analysis.
+🔐 Offensive Security Student | Penetration Testing | Web App Security | CTF Player
 
-🌱 I’m currently learning:
-- Penetration Testing methodologies  
-- Network Security & Threat Analysis  
-- Blue Team & Incident Response Fundamentals  
+Cybersecurity student focused on offensive security and penetration testing.
+Spending most of my time in labs, CTF challenges, and building security tools.
 
-🔭 I’m currently working on:
-- Hands-on cybersecurity labs & projects  
-- Vulnerability assessment and security testing practice  
+🌱 Currently Learning:
+- Web Application Penetration Testing (OWASP Top 10)
+- Network Security & Threat Analysis
+- Vulnerability Assessment & Exploitation Techniques
 
-👯 I’m looking to collaborate on:
-- Cybersecurity projects  
-- Open-source security tools  
-- CTFs and learning-based initiatives  
+🔭 Currently Working On:
+- Hands-on CTF challenges on TryHackMe & HackTheBox
+- Building real-world cybersecurity tools & projects
+- Practicing offensive security techniques in labs
 
-💬 Ask me about:
-- Cybersecurity fundamentals  
-- Ethical hacking & security tools  
-- Video editing & content creation  
+👯 Looking to Collaborate On:
+- Cybersecurity projects & open-source security tools
+- CTF teams & learning-based security initiatives
+- Anything offensive, security-related
 
-🎥 Fun fact:
-- I’m also a **professional video editor** with 2.5+ years of experience, having worked with 50+ clients worldwide.
+💬 Ask Me About:
+- Penetration Testing & Ethical Hacking
+- Web Application Security
+- Getting started in offensive security
 
-📫 How to reach me:
-- 📧 **albashsec@gmail.com**
+🎥 Fun Fact:
+- Outside of security, I'm a freelance video editor
+  with 2.5+ years of experience & 50+ clients worldwide.
+  Discipline from that world carries into everything I do.
+
+## 📬 Connect With Me
+albashsec@gmail.com
 
